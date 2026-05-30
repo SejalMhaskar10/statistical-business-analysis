@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "generated_at": "2026-05-21T21:34:15.012360",
+    "sales_records": 100,
+    "customer_records": 500
+  },
+  "sales_statistics": {
+    "mean_sales": 123650.48,
+    "median_sales": 97955.5,
+    "std_sales": 100161.08527499212,
+    "total_revenue": 12365048.0,
+    "by_product": {
+      "Headphones": 1384033,
+      "Laptop": 3889210,
+      "Monitor": 1348071,
+      "Phone": 2859394,
+      "Tablet": 2884340
+    },
+    "by_region": {
+      "East": 2519639,
+      "North": 3983635,
+      "South": 3737852,
+      "West": 2123922
+    }
+  },
+  "churn_statistics": {
+    "churn_rate": 0.106,
+    "avg_tenure_churned": 6.0,
+    "avg_tenure_retained": 40.15212527964206,
+    "by_contract": {
+      "Month-to-month": 0.20588235294117646,
+      "One year": 0.043010752688172046,
+      "Two year": 0.06944444444444445
+    }
+  },
+  "correlations": {
+    "quantity_sales": 0.6881074758580692,
+    "price_sales": 0.646130952879818,
+    "tenure_churn": -0.5092083615462347,
+    "monthlycharges_churn": 0.10738125992040726
+  }
+}

@@ -1,0 +1,77 @@
+
+================================================================================
+                    STATISTICAL BUSINESS ANALYSIS
+                         EXECUTIVE SUMMARY
+================================================================================
+
+Generated: 2026-05-21 21:34:14
+
+================================================================================
+SALES PERFORMANCE OVERVIEW
+================================================================================
+
+Total Transactions: 100
+Total Revenue: $12,365,048.00
+Average Transaction Value: $123,650.48
+Median Transaction Value: $97,955.50
+Sales Range: $6,540.00 - $373,932.00
+
+Top Performing Product: Laptop
+Best Region: North
+
+================================================================================
+CUSTOMER CHURN ANALYSIS
+================================================================================
+
+Total Customers: 500
+Churned Customers: 53
+Churn Rate: 10.60%
+
+Average Customer Tenure: 36.5 months
+Average Monthly Charges: $113.64
+
+Contract Type with Highest Churn: Month-to-month (20.6%)
+Contract Type with Lowest Churn: One year (4.3%)
+
+================================================================================
+KEY STATISTICAL FINDINGS
+================================================================================
+
+1. Correlation Analysis:
+   - Quantity vs Sales: 0.688 (Strong Positive)
+   - Price vs Sales: 0.646 (Weak/Moderate)
+
+2. Business Impact:
+   - Volume is the primary driver of sales revenue
+   - Price sensitivity is relatively low
+   - Contract type significantly influences customer retention
+
+================================================================================
+RECOMMENDATIONS
+================================================================================
+
+IMMEDIATE ACTIONS:
+1. Launch volume-based promotions (10-15% discount on 5+ units)
+2. Implement annual contract incentives (e.g., 2 months free)
+3. Create regional marketing budgets based on performance
+
+MEDIUM-TERM STRATEGY:
+1. Develop customer risk scoring system
+2. Create targeted retention campaigns for high-risk customers
+3. Optimize product mix based on profitability analysis
+
+LONG-TERM INITIATIVES:
+1. Build predictive churn model for proactive retention
+2. Implement customer lifetime value (CLV) tracking
+3. Develop automated reporting dashboard
+
+================================================================================
+CONTACT & SUPPORT
+================================================================================
+
+For detailed analysis, refer to:
+- Complete HTML Report: output/reports/complete_report.html
+- Visualizations: output/figures/
+- Raw Data Exports: output/data/
+
+================================================================================

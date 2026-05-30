@@ -1,0 +1,12 @@
+Metric,Value
+Mean Sales,"$123,650.48"
+Median Sales,"$97,955.50"
+Std Dev Sales,"$100,161.09"
+Churn Rate,10.60%
+Quantity-Sales Corr,0.6881
+Price-Sales Corr,0.6461
+CI Lower (95%),"$103,776.35"
+CI Upper (95%),"$143,524.61"
+R-squared,0.8839
+Regional Sales P-value,0.0455
+Contract-Churn P-value,0.0000
